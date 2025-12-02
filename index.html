@@ -1,0 +1,291 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EIS Times</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="logo-section">
+            <img src="logo.png" alt="EIS Times Logo" class="logo-img">
+            <div class="site-title">EIS TIMES</div>
+        </div>
+        <div class="nav-icon" onclick="toggleMenu()">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <nav class="mobile-menu" id="mobileMenu">
+        <a href="#home" onclick="toggleMenu()">Home</a>
+        <a href="#releases" onclick="toggleMenu()">Weekly Releases</a>
+        <a href="#about" onclick="toggleMenu()">About</a>
+        <a href="#collabs" onclick="toggleMenu()">Collaborations</a>
+        <a href="#team" onclick="toggleMenu()">Team</a>
+        <a href="#contact" onclick="toggleMenu()">Contact</a>
+    </nav>
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>EIS TIMES</h1>
+            <p>Your Voice, Your Stories</p>
+    
+            <a href="releases/Newspaper10.pdf" target="_blank" class="hero-button">
+                This Week’s Release
+            </a>
+        </div>
+    </section>
+    
+    
+
+    <section class="section" id="releases">
+        <h2 class="section-title">Latest Weekly Releases</h2>
+        <div id="latest-release"></div>
+
+        <div class="releases-container">
+        
+
+            <!-- Issue 10 -->
+            <a class="release-card pdf-card" href="releases/Newspaper10.pdf" target="_blank">
+                <embed src="releases/Newspaper10.pdf#page=1" type="application/pdf" class="pdf-preview">
+                <div class="release-content">
+                    <h3>Issue #10</h3>
+                    <p>Latest edition of EIS Times featuring news, interviews, and campus updates.</p>
+                </div>
+            </a>
+    
+            <!-- Issue 9 -->
+            <a class="release-card pdf-card" href="releases/Newspaper9.pdf" target="_blank">
+                <embed src="releases/Newspaper9.pdf#page=1" type="application/pdf" class="pdf-preview">
+                <div class="release-content">
+                    <h3>Issue #9</h3>
+                    <p>Student achievements and school highlights from this week.</p>
+                </div>
+            </a>
+    
+            <!-- Issue 8 -->
+            <a class="release-card pdf-card" href="releases/Newspaper8.pdf" target="_blank">
+                <embed src="releases/Newspaper8.pdf#page=1" type="application/pdf" class="pdf-preview">
+                <div class="release-content">
+                    <h3>Issue #8</h3>
+                    <p>Creative writing, student opinions, and editorial features.</p>
+                </div>
+            </a>
+    
+            <!-- Issue 7 -->
+            <a class="release-card pdf-card" href="releases/Newspaper7.pdf" target="_blank">
+                <embed src="releases/Newspaper7.pdf#page=1" type="application/pdf" class="pdf-preview">
+                <div class="release-content">
+                    <h3>Issue #7</h3>
+                    <p>Coverage of school events and insights from teachers.</p>
+                </div>
+            </a>
+    
+            <!-- Issue 6 -->
+            <a class="release-card pdf-card" href="releases/Newspaper6.pdf" target="_blank">
+                <embed src="releases/Newspaper6.pdf#page=1" type="application/pdf" class="pdf-preview">
+                <div class="release-content">
+                    <h3>Issue #6</h3>
+                    <p>Sports, arts, and outstanding student achievements.</p>
+                </div>
+            </a>
+    
+            <!-- Issue 5 -->
+            <a class="release-card pdf-card" href="releases/Newspaper5.pdf" target="_blank">
+                <embed src="releases/Newspaper5.pdf#page=1" type="application/pdf" class="pdf-preview">
+                <div class="release-content">
+                    <h3>Issue #5</h3>
+                    <p>Weekly updates and creative student submissions.</p>
+                </div>
+            </a>
+    
+            <!-- Issue 4 -->
+            <a class="release-card pdf-card" href="releases/Newspaper4.pdf" target="_blank">
+                <embed src="releases/Newspaper4.pdf#page=1" type="application/pdf" class="pdf-preview">
+                <div class="release-content">
+                    <h3>Issue #4</h3>
+                    <p>Editorial commentary and news from around the campus.</p>
+                </div>
+            </a>
+    
+            <!-- Issue 3 -->
+            <a class="release-card pdf-card" href="releases/Newspaper3.pdf" target="_blank">
+                <embed src="releases/Newspaper3.pdf#page=1" type="application/pdf" class="pdf-preview">
+                <div class="release-content">
+                    <h3>Issue #3</h3>
+                    <p>Highlights of clubs, student projects, and school activities.</p>
+                </div>
+            </a>
+    
+            <!-- Issue 2 -->
+            <a class="release-card pdf-card" href="releases/Newspaper2.pdf" target="_blank">
+                <embed src="releases/Newspaper2.pdf#page=1" type="application/pdf" class="pdf-preview">
+                <div class="release-content">
+                    <h3>Issue #2</h3>
+                    <p>Interviews, coverage, and weekly student life snapshots.</p>
+                </div>
+            </a>
+    
+            <!-- Issue 1 -->
+            <a class="release-card pdf-card" href="releases/Newspaper1.pdf" target="_blank">
+                <embed src="releases/Newspaper1.pdf#page=1" type="application/pdf" class="pdf-preview">
+                <div class="release-content">
+                    <h3>Issue #1</h3>
+                    <p>The very first issue of EIS Times — the beginning of our journey.</p>
+                </div>
+            </a>
+    
+        </div>
+    </section>
+    
+
+    <!-- About Section -->
+    <section class="section about-section" id="about">
+        <h2 class="section-title">About EIS Times</h2>
+        <div class="about-content">
+            <p>
+                EIS Times is the official student-led newspaper of Education International School in Riyadh. 
+                Created by students and for students, our publication aims to inform, inspire, and connect the 
+                school community through storytelling, creativity, and meaningful journalism.
+            </p>
+
+            <p>
+                Our newspaper strengthens school spirit, spreads information quickly, and gives every student 
+                a platform to be heard. From news to creative writing, interviews to student opinions, 
+                EIS Times highlights achievements, supports communication, and builds unity across our campus.
+            </p>
+
+            <div class="vm-container">
+                <div class="vm-card">
+                    <h3>🎯 Our Vision</h3>
+                    <p>
+                        To become a trusted, student-driven media platform that empowers every learner 
+                        at EIS to express themselves, stay informed, and feel connected to their community.
+                    </p>
+                </div>
+                <div class="vm-card">
+                    <h3>🚀 Our Mission</h3>
+                    <p>
+                        • Provide accurate, engaging, and relevant content.<br>
+                        • Amplify student voices and encourage creativity.<br>
+                        • Highlight achievements, events, and stories.<br>
+                        • Build journalism, design, and media skills.<br>
+                        • Strengthen communication and unity within EIS.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Collaborations -->
+    <section class="section" id="collabs">
+        <h2 class="section-title">Our Collaborations</h2>
+        <div class="collab-grid">
+            <div class="collab-item">
+                <div class="collab-icon">🤝</div>
+                <h4>Student Council</h4>
+            </div>
+            <div class="collab-item">
+                <div class="collab-icon">🎨</div>
+                <h4>Arts Club</h4>
+            </div>
+            <div class="collab-item">
+                <div class="collab-icon">⚽</div>
+                <h4>Sports Committee</h4>
+            </div>
+            <div class="collab-item">
+                <div class="collab-icon">🔬</div>
+                <h4>Science Society</h4>
+            </div>
+        </div>
+    </section>
+
+    <!-- Meet the Team -->
+    <section class="section about-section" id="team">
+        <h2 class="section-title">Meet the Team</h2>
+        <div class="team-grid">
+
+            <div class="team-member">
+                <div class="team-avatar">R</div>
+                <h4>Rowaa Ghaleb</h4>
+                <p>Founder & Journalist</p>
+            </div>
+
+            <div class="team-member">
+                <div class="team-avatar">J</div>
+                <h4>Jana Amjad</h4>
+                <p>Editor in Chief</p>
+            </div>
+
+            <div class="team-member">
+                <div class="team-avatar">A</div>
+                <h4>Alaa Farajallah</h4>
+                <p>Data Manager</p>
+            </div>
+
+            <div class="team-member">
+                <div class="team-avatar">M</div>
+                <h4>Maya Abusultan</h4>
+                <p>Data Manager</p>
+            </div>
+
+            <div class="team-member">
+                <div class="team-avatar">J</div>
+                <h4>Jana Taha</h4>
+                <p>Journalist</p>
+            </div>
+
+            <div class="team-member">
+                <div class="team-avatar">L</div>
+                <h4>Lia Haroun</h4>
+                <p>EIS Times News Press</p>
+            </div>
+
+            <div class="team-member">
+                <div class="team-avatar">M</div>
+                <h4>Minwah</h4>
+                <p>Designer</p>
+            </div>
+
+            <div class="team-member">
+                <div class="team-avatar">L</div>
+                <h4>Leen Mokaid</h4>
+                <p>Social Media Manager</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact-section" id="contact">
+        <h2 class="section-title">Reach Out to Us</h2>
+        <div class="contact-info">
+            <div class="contact-item">
+                <h4>📧 Email</h4>
+                <a href="mailto:eistimes@school.edu">eistimes@school.edu</a>
+            </div>
+            <div class="contact-item">
+                <h4>📱 Instagram</h4>
+                <a href="#">@eis_times</a>
+            </div>
+            <div class="contact-item">
+                <h4>📍 Office Location</h4>
+                <p>Room 205, Main Building</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2024 EIS Times. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
